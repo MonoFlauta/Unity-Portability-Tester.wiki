@@ -3,6 +3,11 @@ The current support list is:
 ## GameObjects
 * Checks all prefabs inside are in the designated folder
 
+## Animators
+* Runtime Animator Controller
+* Animation Clips inside Runtime Animator Controller
+* Avatar
+
 ## UI Components
 * Text -> Font
 * Text Mesh Pro -> Font
