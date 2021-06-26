@@ -8,6 +8,10 @@ The current support list is:
 * Animation Clips inside Runtime Animator Controller
 * Avatar
 
+## 2D
+* Sprite Renderer -> Sprite, Shared Material & Shared Materials
+* Sprite Masks -> Sprite
+
 ## UI Components
 * Text -> Font
 * Text Mesh Pro -> Font
