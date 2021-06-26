@@ -1,5 +1,8 @@
 The current support list is:
 
+## GameObjects
+* Checks all prefabs inside are in the designated folder
+
 ## UI Components
 * Text -> Font
 * Text Mesh Pro -> Font
