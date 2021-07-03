@@ -11,6 +11,12 @@ The current support list is:
 ## 2D
 * Sprite Renderer -> Sprite, Shared Material & Shared Materials
 * Sprite Masks -> Sprite
+* Collider2D -> Shared Material
+
+## 3D
+* Mesh Renderer -> Material, Shared Material, Materials & Shared Materials
+* Mesh Filter -> Mesh & Shared Mesh
+* Colliders -> Material & Shared Materials
 
 ## UI Components
 * Text -> Font
